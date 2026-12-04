@@ -1,8 +1,10 @@
+import { Car } from '@prisma/client';
 import dayjs from 'dayjs';
 import { CloudHail, HeartCrack } from 'lucide-react';
 import Link from 'next/link';
+import { ReactNode } from 'react';
 
-import { LapTimeTrackInclude } from '@/04_entities/lap-time';
+import { LapTimeTrackInclude } from '@/04_entities/lap-time/@x/setup';
 import { TRACK_SURFACE_ICONS } from '@/05_shared/config/surface-icons';
 import { TRACK_CLASS_ICONS } from '@/05_shared/config/track-icons';
 import { BOP_CLASS_LABEL, SURFACE_LABEL, TRACK_CLASS_LABEL } from '@/05_shared/lib/dictionaries';
@@ -10,8 +12,7 @@ import { setupDetailRoute } from '@/05_shared/lib/next/routes';
 import { cn } from '@/05_shared/lib/shadcn/utils';
 import { Badge } from '@/05_shared/ui/shadcn/badge';
 import { slugify } from '@/05_shared/utils/slugify';
-import { Car } from '@prisma/client';
-import { ReactNode } from 'react';
+
 import { getSetupAspiration } from '../lib/utils/get-setup-aspiration';
 
 interface Props {

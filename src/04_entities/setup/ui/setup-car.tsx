@@ -2,12 +2,13 @@ import dayjs from 'dayjs';
 import Link from 'next/link';
 import { ReactNode } from 'react';
 
-import { LapTimeCarInclude } from '@/04_entities/lap-time';
+import { LapTimeCarInclude } from '@/04_entities/lap-time/@x/setup';
 import { CAR_CLASS } from '@/05_shared/lib/dictionaries';
 import { setupDetailRoute } from '@/05_shared/lib/next/routes';
 import { cn } from '@/05_shared/lib/shadcn/utils';
 import { Badge } from '@/05_shared/ui/shadcn/badge';
 import { slugify } from '@/05_shared/utils/slugify';
+
 import { getSetupAspiration } from '../lib/utils/get-setup-aspiration';
 
 interface Props {

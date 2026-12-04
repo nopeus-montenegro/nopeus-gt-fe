@@ -30,12 +30,14 @@ export const metadata: Metadata = {
 export default async function CarListAppPage() {
   const cars = await getCarList();
 
-  <script
-    type="application/ld+json"
-    dangerouslySetInnerHTML={{ __html: JSON.stringify(getCarListJsonLd(cars)) }}
-  />;
-
   return (
-    <CarListPage />
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(getCarListJsonLd(cars)) }}
+      />
+
+      <CarListPage />
+    </>
   );
 }

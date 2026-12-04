@@ -1,16 +1,16 @@
 import { Analytics } from '@vercel/analytics/next';
 import { SpeedInsights } from '@vercel/speed-insights/next';
+import { Copyright, Info } from 'lucide-react';
 import type { Metadata } from 'next';
 import { Geist, Geist_Mono } from 'next/font/google';
-
-import { cn } from '@/05_shared/lib/shadcn/utils';
+import Link from 'next/link';
 
 import { AuthorizationModal } from '@/03_features/authorization';
+import { cn } from '@/05_shared/lib/shadcn/utils';
 import { MENU_PRIORITY, MenuPortal } from '@/05_shared/ui/menu-portal';
 import { Popover, PopoverContent, PopoverDescription, PopoverHeader, PopoverTitle, PopoverTrigger } from '@/05_shared/ui/shadcn/popover';
 import { Toaster } from '@/05_shared/ui/shadcn/sonner';
-import { Copyright, Info } from 'lucide-react';
-import Link from 'next/link';
+
 import './globals.css';
 import styles from './layout.module.css';
 import { QueryProvider } from './providers/query-provider';

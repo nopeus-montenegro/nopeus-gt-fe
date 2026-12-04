@@ -1,15 +1,15 @@
 import { notFound } from 'next/navigation';
 import { Suspense } from 'react';
 
+import { CarHeader } from '@/02_widgets/sticky-header';
 import { CarInclude } from '@/04_entities/car';
 import { getCar } from '@/04_entities/car/index.server';
 import { LapTimeTrackInclude } from '@/04_entities/lap-time';
-import { getLapTimeTrackCached } from '@/04_entities/lap-time/model/get-lap-time';
+import { getLapTimeTrackCached } from '@/04_entities/lap-time/index.server';
 import { AsyncPageSearchParams } from '@/05_shared/lib/types';
 import { Breadcrumbs } from '@/05_shared/ui/breadcrumbs/ui/breadcrumbs';
 import { slugify } from '@/05_shared/utils/slugify';
 
-import { CarHeader } from '@/02_widgets/sticky-header';
 import { SetupTrackList } from './setup-track-list';
 
 interface Props {

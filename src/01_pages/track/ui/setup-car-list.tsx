@@ -1,8 +1,7 @@
 'use client';
 
 import { SetupList } from '@/02_widgets/setup-list';
-import { FilterList, SetupCarFilters } from '@/03_features/filter-sort';
-import { useUrlFilters } from '@/03_features/filter-sort/hooks/use-url-filters';
+import { FilterList, SetupCarFilters, useUrlFilters } from '@/03_features/filter-sort';
 import { LapTimeCarInclude } from '@/04_entities/lap-time';
 import { SetupCar, SetupSkeleton } from '@/04_entities/setup';
 import { ResolvedPageSearchParams } from '@/05_shared/lib/types';

@@ -1,3 +1,11 @@
 {
-  "files.eol": "\n"
+  "files.eol": "\n",
+  "js/ts.tsdk.path": "node_modules\\typescript\\lib",
+  "js/ts.format.enabled": false,
+  "editor.formatOnSave": false,
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit"
+  },
+  "editor.formatOnPaste": false,
+  "editor.autoIndent": "advanced"
 }

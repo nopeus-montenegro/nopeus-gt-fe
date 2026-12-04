@@ -11,7 +11,7 @@ interface PageProps {
 export async function generateStaticParams() {
   const manifest = await getFullNewsFeed();
   return manifest.map(news => ({
-    slug: news.slug,
+    newsSlug: news.slug,
   }));
 }
 
